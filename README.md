@@ -89,6 +89,7 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 
 ## Output
 
+![Uploading WhatsApp Image 2026-12-07 at 12.23.02 PM (1).jpeg…]()
 
 
 ## Viva-Voce Questions
